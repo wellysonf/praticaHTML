@@ -1,0 +1,17 @@
+ h1 {
+     color: blue;
+ }
+
+ #subtitulo {
+     color: chocolate;
+ }
+
+ .texto {
+     color: darkgoldenrod;
+ }
+ #principal p{
+    font-weight: 900;
+ }
+ a{
+    display: block;
+ }
